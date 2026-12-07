@@ -1,0 +1,26 @@
+{
+ "run_id": "20261206-213010-a00062",
+ "who": "timgordontg",
+ "title": "Add one unit test to tests/test_score.py for an edge case of the scoring code that is not covered yet. Do not change library code. Keep it\u2026",
+ "files": [
+  "tests/test_score.py",
+  "planted/score.py"
+ ],
+ "pr": null,
+ "started_at": 1796610619.8438022,
+ "finished_at": 1796610657.6653328,
+ "offered": true,
+ "crossed": [],
+ "status": "verified",
+ "detail": "tests passed",
+ "author": "Claude",
+ "approved_by": [],
+ "fixed_for": [],
+ "blind_first": null,
+ "blind_final": null,
+ "issues": [],
+ "seconds": 46.7,
+ "tokens": 127260,
+ "cost_usd": 0.0,
+ "ai_credits": 0.0
+}
