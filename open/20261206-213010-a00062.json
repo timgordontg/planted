@@ -6,10 +6,14 @@
   "tests/test_score.py",
   "planted/score.py"
  ],
- "symbols": {},
+ "symbols": {
+  "tests/test_score.py": [
+   "NoiseRejectionAlpha.test_alpha_just_inside_boundaries_accepted"
+  ]
+ },
  "pr": null,
  "started_at": 1796610619.8438022,
- "updated_at": 1796610619.8438022,
+ "updated_at": 1796610657.188571,
  "state": "working",
  "contracts": []
 }
