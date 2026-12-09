@@ -3,15 +3,20 @@
  "who": "timgordontg",
  "title": "Serves: job search (planted is Tim's public ML-honesty showcase for recruiters; the README promises 'No setup, no dependencies. Pure\u2026",
  "files": [
+  ".github/workflows/tests.yml",
+  "docs/CI.md",
   "pyproject.toml",
   "planted/__main__.py",
   "tests/test_cli_smoke.py",
   "tests/test_spx_data.py"
  ],
- "symbols": {},
+ "symbols": {
+  ".github/workflows/tests.yml": [],
+  "docs/CI.md": []
+ },
  "pr": null,
  "started_at": 1796785821.673238,
- "updated_at": 1796785821.673238,
+ "updated_at": 1796786029.813136,
  "state": "working",
  "contracts": []
 }
