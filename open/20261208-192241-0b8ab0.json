@@ -1,0 +1,30 @@
+{
+ "run_id": "20261208-192241-0b8ab0",
+ "who": "timgordontg",
+ "title": "Serves: job search (planted is Tim's public ML-honesty showcase for recruiters; README must be true and runnable). Self-mergeable hobby\u2026",
+ "files": [
+  "README.md",
+  "planted/__main__.py",
+  "planted/benchmark.py",
+  "planted/figures.py",
+  "planted/spx_data.py",
+  "planted/worlds.py",
+  "planted/methods.py",
+  "planted/score.py",
+  "examples/custom_method.py",
+  "figures/fire_rate.svg",
+  "figures/hallucination.svg",
+  "figures/recovery.svg",
+  "pyproject.toml",
+  "tests/test_methods.py",
+  "tests/test_null_sanity.py",
+  "tests/test_score.py",
+  "tests/test_spx_data.py"
+ ],
+ "symbols": {},
+ "pr": null,
+ "started_at": 1796775770.6010327,
+ "updated_at": 1796775770.6010327,
+ "state": "working",
+ "contracts": []
+}
