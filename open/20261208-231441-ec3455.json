@@ -3,15 +3,46 @@
  "who": "timgordontg",
  "title": "Serves: job search (planted is Tim's public ML-honesty showcase; the leaderboard is what a recruiter runs first, so its output must be\u2026",
  "files": [
+  "tests/test_benchmark.py",
   "planted/benchmark.py",
   "tests/test_null_sanity.py",
   "planted/methods.py",
   "examples/custom_method.py"
  ],
- "symbols": {},
+ "symbols": {
+  "tests/test_benchmark.py": [
+   "Boom",
+   "RaisingMethod",
+   "RaisingMethod.match",
+   "LongNamedRandom",
+   "RunBenchmarkStructure",
+   "RunBenchmarkStructure.test_keys_and_curves",
+   "RunBenchmarkStructure.test_sep_order_is_preserved",
+   "RunBenchmarkStructure.test_n_seeds_respected",
+   "RunBenchmarkStructure.test_n_seeds_respected.Counting",
+   "RunBenchmarkStructure.test_n_seeds_respected.Counting.match",
+   "RunBenchmarkStructure.test_progress_called_once_per_sep",
+   "RunBenchmarkStructure.test_deterministic",
+   "Leaderboard",
+   "Leaderboard.setUpClass",
+   "Leaderboard.test_one_card_per_method",
+   "Leaderboard.test_ranked_by_composite_descending",
+   "Leaderboard.test_silent_when_not_verbose",
+   "Leaderboard.test_accepts_instances_and_matches_run_benchmark",
+   "Leaderboard.test_verbose_prints_table",
+   "_table_rows",
+   "PrintTable",
+   "PrintTable._card",
+   "PrintTable.test_header_and_rows",
+   "PrintTable.test_long_method_name_does_not_break",
+   "RaisingMethodBehavior",
+   "RaisingMethodBehavior.test_run_benchmark_propagates",
+   "RaisingMethodBehavior.test_leaderboard_propagates"
+  ]
+ },
  "pr": null,
  "started_at": 1796789689.134508,
- "updated_at": 1796789689.134508,
+ "updated_at": 1796789854.9408095,
  "state": "working",
  "contracts": []
 }
