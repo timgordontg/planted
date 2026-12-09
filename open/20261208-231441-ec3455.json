@@ -1,0 +1,17 @@
+{
+ "run_id": "20261208-231441-ec3455",
+ "who": "timgordontg",
+ "title": "Serves: job search (planted is Tim's public ML-honesty showcase; the leaderboard is what a recruiter runs first, so its output must be\u2026",
+ "files": [
+  "planted/benchmark.py",
+  "tests/test_null_sanity.py",
+  "planted/methods.py",
+  "examples/custom_method.py"
+ ],
+ "symbols": {},
+ "pr": null,
+ "started_at": 1796789689.134508,
+ "updated_at": 1796789689.134508,
+ "state": "working",
+ "contracts": []
+}
