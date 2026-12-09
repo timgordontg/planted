@@ -4,6 +4,8 @@
  "title": "Serves: job search (planted is Tim's public ML-honesty showcase for recruiters; README must be true and runnable). Self-mergeable hobby\u2026",
  "files": [
   "README.md",
+  "docs/README_CHECK.md",
+  "tests/test_cli_smoke.py",
   "planted/__main__.py",
   "planted/benchmark.py",
   "planted/figures.py",
@@ -21,10 +23,25 @@
   "tests/test_score.py",
   "tests/test_spx_data.py"
  ],
- "symbols": {},
+ "symbols": {
+  "README.md": [],
+  "docs/README_CHECK.md": [],
+  "tests/test_cli_smoke.py": [
+   "TestCliSmoke",
+   "TestCliSmoke.setUpClass",
+   "TestCliSmoke.tearDownClass",
+   "TestCliSmoke._ok",
+   "TestCliSmoke.test_help",
+   "TestCliSmoke.test_demo",
+   "TestCliSmoke.test_spx",
+   "TestCliSmoke.test_bench",
+   "TestCliSmoke.test_example",
+   "TestCliSmoke.test_figures"
+  ]
+ },
  "pr": null,
  "started_at": 1796775770.6010327,
- "updated_at": 1796775770.6010327,
+ "updated_at": 1796776061.3096914,
  "state": "working",
  "contracts": []
 }
