@@ -3,6 +3,7 @@
  "who": "timgordontg",
  "title": "Serves: job search (planted is Tim's public ML-honesty showcase; README promises 'No setup, no dependencies. Pure Python.' and pyproject\u2026",
  "files": [
+  "tests/test_packaging_claims.py",
   "tests/test_cli_smoke.py",
   "tests/test_methods.py",
   "tests/test_null_sanity.py",
@@ -19,10 +20,21 @@
   "planted/worlds.py",
   "examples/custom_method.py"
  ],
- "symbols": {},
+ "symbols": {
+  "tests/test_packaging_claims.py": [
+   "_py_files",
+   "_read",
+   "TestPackagingClaims",
+   "TestPackagingClaims.test_sources_parse_as_python_39",
+   "TestPackagingClaims.test_planted_imports_only_stdlib",
+   "TestPackagingClaims.test_pyproject_has_no_runtime_dependencies_text",
+   "TestPackagingClaims.test_pyproject_has_no_runtime_dependencies_tomllib",
+   "TestPackagingClaims.test_unittest_discover_passes"
+  ]
+ },
  "pr": null,
  "started_at": 1796787568.161191,
- "updated_at": 1796787568.161191,
+ "updated_at": 1796787821.6063883,
  "state": "working",
  "contracts": []
 }
